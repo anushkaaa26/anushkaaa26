@@ -267,7 +267,6 @@ def build_hero_banner(live_count: int) -> str:
         "DuckDB",
         "Next.js 15",
         "PostgreSQL",
-        "PyTorch",
     ]
     chip_svgs = []
     cx = 40
@@ -353,9 +352,9 @@ def build_hero_banner(live_count: int) -> str:
   <text x="802" y="158" fill="#E5E7EB" font-size="12" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">{live_count} live apps on Vercel / Render</text>
 
   <rect x="728" y="180" width="338" height="34" rx="8" fill="url(#accentPill)"/>
-  <text x="897" y="201" text-anchor="middle" fill="#FFFFFF" font-size="12" font-weight="700"
+  <text x="897" y="201" text-anchor="middle" fill="#FFFFFF" font-size="11.5" font-weight="700"
         font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif">
-    Latest Flagships: ImpactLens · PeopleOps · SentinelSQL
+    Flagships: ImpactLens · PeopleOps · SentinelSQL
   </text>
 </svg>
 """
