@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="264" viewBox="0 0 1120 264" role="img" aria-label="Anushka Dhiman Profile Header">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#14151B"/>
+      <stop offset="65%" stop-color="#171923"/>
+      <stop offset="100%" stop-color="#1B1F30"/>
+    </linearGradient>
+    <radialGradient id="cobaltGlow" cx="0.86" cy="0.2" r="0.55">
+      <stop offset="0%" stop-color="#3B82F6" stop-opacity="0.24"/>
+      <stop offset="55%" stop-color="#8B5CF6" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#14151B" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="accentPill" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#2563EB"/>
+      <stop offset="100%" stop-color="#7C3AED"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="2" y="2" width="1116" height="260" rx="20" fill="url(#bgGrad)" stroke="#2A2D3A" stroke-width="1.5"/>
+  <rect x="2" y="2" width="1116" height="260" rx="20" fill="url(#cobaltGlow)"/>
+
+  <!-- Subtle architectural grid lines -->
+  <g stroke="#FFFFFF" stroke-opacity="0.03" stroke-width="1">
+    <line x1="0" y1="66" x2="1120" y2="66"/>
+    <line x1="0" y1="132" x2="1120" y2="132"/>
+    <line x1="0" y1="198" x2="1120" y2="198"/>
+    <line x1="680" y1="0" x2="680" y2="264"/>
+  </g>
+
+  <!-- Availability pill -->
+  <rect x="40" y="34" width="248" height="26" rx="13" fill="#182235" stroke="#2D4A7C" stroke-width="1"/>
+  <circle cx="56" cy="47" r="4" fill="#34D399"/>
+  <text x="68" y="51" fill="#A7F3D0" font-size="11" font-weight="700" letter-spacing="0.6"
+        font-family="ui-monospace, SFMono-Regular, Menlo, monospace">OPEN TO SDE &amp; AI ENGINEER ROLES</text>
+
+  <!-- Display Name & Handle -->
+  <text x="40" y="106" fill="#F9FAFB" font-size="38" font-weight="800" letter-spacing="-0.8"
+        font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif">Anushka Dhiman</text>
+  <text x="360" y="106" fill="#60A5FA" font-size="17" font-weight="600"
+        font-family="ui-monospace, SFMono-Regular, Menlo, monospace">— @anushkaaa26</text>
+
+  <!-- Core Engineering Thesis -->
+  <text x="40" y="142" fill="#E5E7EB" font-size="16" font-weight="500"
+        font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif">
+    Agentic AI &amp; Deterministic Systems  ·  <tspan fill="#93C5FD" font-weight="700">Agents propose. Deterministic engines decide.</tspan>
+  </text>
+  <text x="40" y="168" fill="#9CA3AF" font-size="13.5" font-weight="400"
+        font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif">
+    B.Tech CSE (AI &amp; ML) · VIT Bhopal '26 · Guarded, eval-backed AI systems
+  </text>
+
+  <!-- Tech Chips -->
+  <rect x="40" y="208" width="70" height="28" rx="8" fill="#232634" stroke="#34384B" stroke-width="1"/><text x="74.8" y="226" text-anchor="middle" fill="#D1D5DB" font-size="11.5" font-weight="600" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif">Python</text><rect x="117" y="208" width="100" height="28" rx="8" fill="#232634" stroke="#34384B" stroke-width="1"/><text x="167.0" y="226" text-anchor="middle" fill="#D1D5DB" font-size="11.5" font-weight="600" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif">TypeScript</text><rect x="225" y="208" width="92" height="28" rx="8" fill="#232634" stroke="#34384B" stroke-width="1"/><text x="271.2" y="226" text-anchor="middle" fill="#D1D5DB" font-size="11.5" font-weight="600" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif">LangGraph</text><rect x="325" y="208" width="77" height="28" rx="8" fill="#232634" stroke="#34384B" stroke-width="1"/><text x="363.6" y="226" text-anchor="middle" fill="#D1D5DB" font-size="11.5" font-weight="600" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif">FastAPI</text><rect x="410" y="208" width="70" height="28" rx="8" fill="#232634" stroke="#34384B" stroke-width="1"/><text x="444.8" y="226" text-anchor="middle" fill="#D1D5DB" font-size="11.5" font-weight="600" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif">DuckDB</text><rect x="487" y="208" width="100" height="28" rx="8" fill="#232634" stroke="#34384B" stroke-width="1"/><text x="537.0" y="226" text-anchor="middle" fill="#D1D5DB" font-size="11.5" font-weight="600" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif">Next.js 15</text><rect x="595" y="208" width="100" height="28" rx="8" fill="#232634" stroke="#34384B" stroke-width="1"/><text x="645.0" y="226" text-anchor="middle" fill="#D1D5DB" font-size="11.5" font-weight="600" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif">PostgreSQL</text><rect x="703" y="208" width="77" height="28" rx="8" fill="#232634" stroke="#34384B" stroke-width="1"/><text x="741.6" y="226" text-anchor="middle" fill="#D1D5DB" font-size="11.5" font-weight="600" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif">PyTorch</text>
+
+  <!-- Right System Card (Shot 2 dark recessed panel) -->
+  <rect x="708" y="32" width="376" height="200" rx="14" fill="#0F1016" stroke="#282C3C" stroke-width="1.2"/>
+  <circle cx="730" cy="54" r="4.5" fill="#EF4444"/>
+  <circle cx="745" cy="54" r="4.5" fill="#F59E0B"/>
+  <circle cx="760" cy="54" r="4.5" fill="#10B981"/>
+  <text x="1064" y="58" text-anchor="end" fill="#6B7280" font-size="11" font-weight="600"
+        font-family="ui-monospace, SFMono-Regular, Menlo, monospace">system.status</text>
+  <line x1="726" y1="70" x2="1066" y2="70" stroke="#202330" stroke-width="1"/>
+
+  <text x="728" y="98" fill="#60A5FA" font-size="12" font-weight="600" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">focus</text>
+  <text x="802" y="98" fill="#E5E7EB" font-size="12" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">TIA · Text-to-SQL · Eval RAG</text>
+
+  <text x="728" y="128" fill="#A78BFA" font-size="12" font-weight="600" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">guards</text>
+  <text x="802" y="128" fill="#E5E7EB" font-size="12" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">AST · sqlglot · HMAC · EnergyPlus</text>
+
+  <text x="728" y="158" fill="#34D399" font-size="12" font-weight="600" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">shipped</text>
+  <text x="802" y="158" fill="#E5E7EB" font-size="12" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">11 live apps on Vercel / Render</text>
+
+  <rect x="728" y="180" width="338" height="34" rx="8" fill="url(#accentPill)"/>
+  <text x="897" y="201" text-anchor="middle" fill="#FFFFFF" font-size="12" font-weight="700"
+        font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif">
+    Latest Flagships: ImpactLens · PeopleOps · SentinelSQL
+  </text>
+</svg>
