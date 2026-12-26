@@ -144,36 +144,48 @@ def fetch_github_data(cached_json: Path | None = None) -> dict:
 
 
 def build_repo_card(card: RepoCard) -> str:
+    accents = {
+        "impactlens": "#22D3EE",
+        "peopleops-copilot": "#A855F7",
+        "sentinel-sql": "#10B981",
+        "ap2-guard": "#F43F5E",
+        "Ops-Pilot": "#F59E0B",
+        "vizexperts-inspection": "#EC4899",
+    }
+    accent = accents.get(card.name, "#60A5FA")
     status_badge = (
-        '<text x="514" y="34" text-anchor="end" fill="#60A5FA" font-size="11.5" font-weight="600" '
-        'font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif">live &#8599;</text>'
+        f'<rect x="462" y="18" width="54" height="20" rx="10" fill="#0F172A" stroke="{accent}" stroke-width="0.9"/>'
+        f'<text x="489" y="31.5" text-anchor="middle" fill="{accent}" font-size="10.5" font-weight="700" '
+        'font-family="ui-monospace, SFMono-Regular, Menlo, monospace">LIVE &#8599;</text>'
         if card.has_live
-        else '<text x="514" y="34" text-anchor="end" fill="#6E7681" font-size="11.5" font-weight="500" '
-        'font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif">repo &#8599;</text>'
+        else f'<rect x="462" y="18" width="54" height="20" rx="10" fill="#0F172A" stroke="{accent}" stroke-width="0.9"/>'
+        f'<text x="489" y="31.5" text-anchor="middle" fill="{accent}" font-size="10.5" font-weight="700" '
+        'font-family="ui-monospace, SFMono-Regular, Menlo, monospace">REPO &#8599;</text>'
     )
 
     return f"""<svg xmlns="http://www.w3.org/2000/svg" width="540" height="148" viewBox="0 0 540 148" role="img" aria-label="{esc(card.name)}">
-  <rect x="0.75" y="0.75" width="538.5" height="146.5" rx="10" fill="#161B22" stroke="#30363D" stroke-width="1"/>
+  <rect x="0.75" y="0.75" width="538.5" height="146.5" rx="12" fill="#0D1224" stroke="#2D3558" stroke-width="1.1"/>
+  <rect x="0.75" y="14" width="4" height="120" rx="2" fill="{accent}"/>
 
   <!-- Subtle GitHub repo icon -->
   <path d="M24 22.5A1.5 1.5 0 0125.5 21h9a1.5 1.5 0 011.5 1.5v12a.5.5 0 01-.75.43L30 31.8l-5.25 3.13A.5.5 0 0124 34.5v-12z"
-        fill="none" stroke="#8B949E" stroke-width="1.4" stroke-linejoin="round"/>
+        fill="none" stroke="{accent}" stroke-width="1.4" stroke-linejoin="round"/>
 
-  <text x="45" y="34" fill="#F0F6FC" font-size="16" font-weight="600"
+  <text x="45" y="34" fill="#F8FAFC" font-size="16" font-weight="700"
         font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif">{esc(card.name)}</text>
 
   {status_badge}
 
-  <text x="24" y="68" fill="#8B949E" font-size="13" font-weight="400"
+  <text x="24" y="68" fill="#94A3B8" font-size="13" font-weight="400"
         font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif">{esc(card.summary_1)}</text>
-  <text x="24" y="88" fill="#8B949E" font-size="13" font-weight="400"
+  <text x="24" y="88" fill="#94A3B8" font-size="13" font-weight="400"
         font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif">{esc(card.summary_2)}</text>
 
   <circle cx="30" cy="122" r="4.5" fill="{card.lang_color}"/>
-  <text x="41" y="126" fill="#C9D1D9" font-size="12" font-weight="500"
+  <text x="41" y="126" fill="#E2E8F0" font-size="12" font-weight="600"
         font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif">{esc(card.language)}</text>
 
-  <text x="514" y="126" text-anchor="end" fill="#6E7681" font-size="11.5" font-weight="500"
+  <text x="514" y="126" text-anchor="end" fill="#64748B" font-size="11.5" font-weight="500"
         font-family="ui-monospace, SFMono-Regular, Menlo, monospace">{esc(card.stack)}</text>
 </svg>
 """
@@ -193,17 +205,17 @@ def build_activity_svg(data: dict) -> str:
         if r.get("homepageUrl") and "github.com/anushkaaa26" not in r["homepageUrl"]
     )
 
-    # Shot 1 calm cobalt-blue monochrome contribution ramp
+    # Neon Prism contribution ramp (Cyan -> Violet -> Magenta)
     def cell_color(count: int) -> str:
         if count <= 0:
-            return "#21262D"
+            return "#161B2E"
         if count <= 2:
-            return "#1D3557"
+            return "#0E7490"
         if count <= 5:
-            return "#1D4ED8"
+            return "#06B6D4"
         if count <= 9:
-            return "#3B82F6"
-        return "#60A5FA"
+            return "#8B5CF6"
+        return "#EC4899"
 
     cells: list[str] = []
     start_x = 24
@@ -289,11 +301,11 @@ def build_activity_svg(data: dict) -> str:
 
   <!-- Subtle scale -->
   <text x="580" y="186" fill="#6E7681" font-size="11" font-family="ui-sans-serif, sans-serif">Less</text>
-  <rect x="610" y="177" width="10" height="10" rx="2" fill="#21262D"/>
-  <rect x="624" y="177" width="10" height="10" rx="2" fill="#1D3557"/>
-  <rect x="638" y="177" width="10" height="10" rx="2" fill="#1D4ED8"/>
-  <rect x="652" y="177" width="10" height="10" rx="2" fill="#3B82F6"/>
-  <rect x="666" y="177" width="10" height="10" rx="2" fill="#60A5FA"/>
+  <rect x="610" y="177" width="10" height="10" rx="2" fill="#161B2E"/>
+  <rect x="624" y="177" width="10" height="10" rx="2" fill="#0E7490"/>
+  <rect x="638" y="177" width="10" height="10" rx="2" fill="#06B6D4"/>
+  <rect x="652" y="177" width="10" height="10" rx="2" fill="#8B5CF6"/>
+  <rect x="666" y="177" width="10" height="10" rx="2" fill="#EC4899"/>
   <text x="684" y="186" fill="#6E7681" font-size="11" font-family="ui-sans-serif, sans-serif">More</text>
 
   <!-- Hairline Divider -->
@@ -322,7 +334,6 @@ def main() -> None:
     ASSETS_DIR.mkdir(parents=True, exist_ok=True)
     # Remove legacy bloated SVGs if present
     for old in (
-        "hero-banner.svg",
         "kpi-bento.svg",
         "activity-and-stack.svg",
         "card-truehire.svg",

@@ -1,43 +1,51 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="266" viewBox="0 0 1080 266" role="img" aria-label="Open Source Contributions">
-  <rect x="0.75" y="0.75" width="1078.5" height="264.5" rx="10" fill="#0D1117" stroke="#30363D" stroke-width="1"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="270" viewBox="0 0 1080 270" role="img" aria-label="Open Source Contributions">
+  <defs>
+    <linearGradient id="ossGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#22D3EE"/>
+      <stop offset="50%" stop-color="#A855F7"/>
+      <stop offset="100%" stop-color="#EC4899"/>
+    </linearGradient>
+  </defs>
+  <rect x="0.75" y="0.75" width="1078.5" height="268.5" rx="12" fill="#090B14" stroke="#2D3558" stroke-width="1.2"/>
+  <rect x="1" y="1" width="1078" height="3" rx="2" fill="url(#ossGrad)"/>
 
-  <text x="24" y="34" fill="#F0F6FC" font-size="15" font-weight="700"
+  <text x="24" y="34" fill="#F8FAFC" font-size="15" font-weight="800"
         font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif">OPEN SOURCE ENGINEERING BOARD</text>
-  <text x="1056" y="34" text-anchor="end" fill="#8B949E" font-size="12" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">1 Merged &#183; 4 Open Upstream PRs</text>
-  <line x1="24" y1="48" x2="1056" y2="48" stroke="#21262D" stroke-width="1"/>
+  <text x="1056" y="34" text-anchor="end" fill="#22D3EE" font-size="12" font-weight="600" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">1 Merged &#183; 4 Open Upstream PRs</text>
+  <line x1="24" y1="48" x2="1056" y2="48" stroke="#1E293B" stroke-width="1"/>
 
   <!-- Row 1: sqlfluff -->
-  <rect x="24" y="60" width="1032" height="34" rx="6" fill="#161B22" stroke="#30363D" stroke-width="0.8"/>
-  <rect x="34" y="67" width="70" height="20" rx="10" fill="#271B3D" stroke="#8957E5" stroke-width="0.8"/>
-  <text x="69" y="81" text-anchor="middle" fill="#D2A8FF" font-size="10.5" font-weight="700" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">MERGED</text>
-  <text x="118" y="81" fill="#F0F6FC" font-size="13" font-weight="600" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif">sqlfluff/sqlfluff #9545</text>
-  <text x="340" y="81" fill="#8B949E" font-size="12.5" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif">Fixed Rule_Example_L001 documented SQL; passed Python 3.10–3.14, Rust dialects, mypy &amp; 100% coverage</text>
+  <rect x="24" y="60" width="1032" height="35" rx="7" fill="#111629" stroke="#8B5CF6" stroke-opacity="0.45" stroke-width="1"/>
+  <rect x="34" y="67.5" width="70" height="20" rx="10" fill="#2E1065" stroke="#A855F7" stroke-width="0.9"/>
+  <text x="69" y="81.5" text-anchor="middle" fill="#E9D5FF" font-size="10.5" font-weight="700" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">MERGED</text>
+  <text x="118" y="82" fill="#F8FAFC" font-size="13" font-weight="700" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif">sqlfluff/sqlfluff #9545</text>
+  <text x="348" y="82" fill="#94A3B8" font-size="12.5" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif">Fixed Rule_Example_L001 documented SQL; passed Python 3.10–3.14, Rust dialects, mypy &amp; 100% coverage</text>
 
   <!-- Row 2: scipy -->
-  <rect x="24" y="100" width="1032" height="34" rx="6" fill="#161B22" stroke="#30363D" stroke-width="0.8"/>
-  <rect x="34" y="107" width="70" height="20" rx="10" fill="#0F291E" stroke="#238636" stroke-width="0.8"/>
-  <text x="69" y="121" text-anchor="middle" fill="#7EE787" font-size="10.5" font-weight="700" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">OPEN</text>
-  <text x="118" y="121" fill="#F0F6FC" font-size="13" font-weight="600" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif">scipy/scipy #27416</text>
-  <text x="340" y="121" fill="#8B949E" font-size="12.5" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif">Eliminated FunctionDoc parsing in xp_capabilities (1.9x faster) + canonical NumPyDoc ordering</text>
+  <rect x="24" y="101" width="1032" height="35" rx="7" fill="#111629" stroke="#06B6D4" stroke-opacity="0.45" stroke-width="1"/>
+  <rect x="34" y="108.5" width="70" height="20" rx="10" fill="#083344" stroke="#22D3EE" stroke-width="0.9"/>
+  <text x="69" y="122.5" text-anchor="middle" fill="#A5F3FC" font-size="10.5" font-weight="700" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">OPEN</text>
+  <text x="118" y="123" fill="#F8FAFC" font-size="13" font-weight="700" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif">scipy/scipy #27416</text>
+  <text x="348" y="123" fill="#94A3B8" font-size="12.5" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif">Eliminated FunctionDoc parsing in xp_capabilities (1.9x faster) + canonical NumPyDoc ordering</text>
 
   <!-- Row 3: huggingface_hub -->
-  <rect x="24" y="140" width="1032" height="34" rx="6" fill="#161B22" stroke="#30363D" stroke-width="0.8"/>
-  <rect x="34" y="147" width="70" height="20" rx="10" fill="#0F291E" stroke="#238636" stroke-width="0.8"/>
-  <text x="69" y="161" text-anchor="middle" fill="#7EE787" font-size="10.5" font-weight="700" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">OPEN</text>
-  <text x="118" y="161" fill="#F0F6FC" font-size="13" font-weight="600" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif">huggingface/huggingface_hub #5677</text>
-  <text x="340" y="161" fill="#8B949E" font-size="12.5" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif">Guarded sys.stderr is None in console-less apps across tqdm, logging, StatusLine &amp; upload display</text>
+  <rect x="24" y="142" width="1032" height="35" rx="7" fill="#111629" stroke="#F59E0B" stroke-opacity="0.45" stroke-width="1"/>
+  <rect x="34" y="149.5" width="70" height="20" rx="10" fill="#451A03" stroke="#F59E0B" stroke-width="0.9"/>
+  <text x="69" y="163.5" text-anchor="middle" fill="#FDE68A" font-size="10.5" font-weight="700" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">OPEN</text>
+  <text x="118" y="164" fill="#F8FAFC" font-size="13" font-weight="700" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif">huggingface/huggingface_hub #5677</text>
+  <text x="348" y="164" fill="#94A3B8" font-size="12.5" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif">Guarded sys.stderr is None in console-less apps across tqdm, logging, StatusLine &amp; upload display</text>
 
   <!-- Row 4: langfuse -->
-  <rect x="24" y="180" width="1032" height="34" rx="6" fill="#161B22" stroke="#30363D" stroke-width="0.8"/>
-  <rect x="34" y="187" width="70" height="20" rx="10" fill="#0F291E" stroke="#238636" stroke-width="0.8"/>
-  <text x="69" y="201" text-anchor="middle" fill="#7EE787" font-size="10.5" font-weight="700" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">OPEN</text>
-  <text x="118" y="201" fill="#F0F6FC" font-size="13" font-weight="600" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif">langfuse/langfuse #22604</text>
-  <text x="340" y="201" fill="#8B949E" font-size="12.5" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif">Hardened CSV exports &amp; table copy vs CWE-1236 across 11 TypeScript / ClickHouse SQL / Next.js files</text>
+  <rect x="24" y="183" width="1032" height="35" rx="7" fill="#111629" stroke="#EC4899" stroke-opacity="0.45" stroke-width="1"/>
+  <rect x="34" y="190.5" width="70" height="20" rx="10" fill="#500724" stroke="#EC4899" stroke-width="0.9"/>
+  <text x="69" y="204.5" text-anchor="middle" fill="#FBCFE8" font-size="10.5" font-weight="700" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">OPEN</text>
+  <text x="118" y="205" fill="#F8FAFC" font-size="13" font-weight="700" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif">langfuse/langfuse #22604</text>
+  <text x="348" y="205" fill="#94A3B8" font-size="12.5" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif">Hardened CSV exports &amp; table copy vs CWE-1236 across 11 TypeScript / ClickHouse SQL / Next.js files</text>
 
   <!-- Row 5: dagster -->
-  <rect x="24" y="220" width="1032" height="34" rx="6" fill="#161B22" stroke="#30363D" stroke-width="0.8"/>
-  <rect x="34" y="227" width="70" height="20" rx="10" fill="#0F291E" stroke="#238636" stroke-width="0.8"/>
-  <text x="69" y="241" text-anchor="middle" fill="#7EE787" font-size="10.5" font-weight="700" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">OPEN</text>
-  <text x="118" y="241" fill="#F0F6FC" font-size="13" font-weight="600" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif">dagster-io/dagster #34651</text>
-  <text x="340" y="241" fill="#8B949E" font-size="12.5" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif">Normalized .. segments &amp; symlinks in dbt manifest keys across dagster-dg-cli / dagster-cloud-cli</text>
+  <rect x="24" y="224" width="1032" height="35" rx="7" fill="#111629" stroke="#10B981" stroke-opacity="0.45" stroke-width="1"/>
+  <rect x="34" y="231.5" width="70" height="20" rx="10" fill="#064E3B" stroke="#10B981" stroke-width="0.9"/>
+  <text x="69" y="245.5" text-anchor="middle" fill="#A7F3D0" font-size="10.5" font-weight="700" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">OPEN</text>
+  <text x="118" y="246" fill="#F8FAFC" font-size="13" font-weight="700" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif">dagster-io/dagster #34651</text>
+  <text x="348" y="246" fill="#94A3B8" font-size="12.5" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif">Normalized .. segments &amp; symlinks in dbt manifest keys across dagster-dg-cli / dagster-cloud-cli</text>
 </svg>

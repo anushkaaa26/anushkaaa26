@@ -2,25 +2,49 @@
   <img width="100%" src="./assets/hero-banner.svg" alt="Anushka Dhiman - Software, AI & Data Engineer" />
   <br /><br />
   <a href="https://github.com/anushkaaa26/anushka-resume/blob/main/resume.pdf">
-    <img src="https://img.shields.io/badge/Resume-Download_1--Page_PDF-2563EB?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="Download Resume PDF" />
+    <img src="https://img.shields.io/badge/Resume-Download_1--Page_PDF-06B6D4?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="Download Resume PDF" />
   </a>
   <a href="https://www.linkedin.com/in/anushka-dhiman-7b306027b/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-8B5CF6?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <a href="https://leetcode.com/u/anushkadhiman101/">
-    <img src="https://img.shields.io/badge/LeetCode-200%2B_Solved-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" />
+    <img src="https://img.shields.io/badge/LeetCode-200%2B_Solved-F59E0B?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" />
   </a>
   <a href="mailto:anushkadhiman101@gmail.com">
-    <img src="https://img.shields.io/badge/Email-anushkadhiman101%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+    <img src="https://img.shields.io/badge/Email-Hire_Me-EC4899?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
 </div>
 
 ---
 
-### Recruiter Quick-Explore (Click Your Hiring Track)
+### Experience, Credentials & What I Offer Your Team
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <b>💼 Experience & Education</b><br /><br />
+      • <b>AI/ML Intern — Infosys Springboard</b> <i>(Nov – Dec 2025, Remote)</i><br />
+      &nbsp;&nbsp;Built <b>AI-ImpactSense</b> comparing 5 classifiers on 1,300+ seismic records; Random Forest hit <b>91% test accuracy</b> (5-fold CV) in a live <a href="https://ai-impactsense-jghxyvcnxdftwkqjgr3imr.streamlit.app/">Streamlit app</a> (<a href="https://github.com/anushkaaa26/AI-ImpactSense">GitHub</a>).<br /><br />
+      • <b>B.Tech CSE (AI & ML) — VIT Bhopal</b> <i>(2023 – 2027)</i><br />
+      &nbsp;&nbsp;<b>CGPA: 8.11 / 10</b> · 200+ LeetCode problems solved.<br /><br />
+      • <b>Certifications:</b> NPTEL Cloud Computing (<b>IIT Kharagpur</b>) · Applied ML in Python (<b>University of Michigan</b>).
+    </td>
+    <td width="50%" valign="top">
+      <b>🚀 What I Offer Your Engineering Team (Day-1 Impact)</b><br /><br />
+      • <b>Production AI & Safety:</b> Evaluation-driven RAG, <code>sqlglot</code> AST guardrails, PII redaction, and sub-millisecond policy proxies.<br /><br />
+      • <b>Data & Cloud Pipelines:</b> Serverless AWS Medallion lakehouses (PySpark, Athena, Terraform), DuckDB, and <code>pgvector</code> hybrid search.<br /><br />
+      • <b>Upstream OSS Rigor:</b> Active contributor to <b>SQLFluff</b> (merged), <b>SciPy</b>, <b>Hugging Face Hub</b>, <b>Langfuse</b>, and <b>Dagster</b>.<br /><br />
+      • <b>Availability:</b> Open to <b>2026–2027 Internships & New-Grad Offers</b> (Remote / Gurugram / Noida / Bengaluru).
+    </td>
+  </tr>
+</table>
+
+---
+
+### Interactive Recruiter Explorer — Pick Your Hiring Track
 
 <details open>
-<summary><b>🤖 Track 1 — Hiring for AI / LLM / Agent Systems?</b> <i>(RAG, Evals, LangGraph, Guardrails)</i></summary>
+<summary><b>🟣 Track 1 — AI / LLM / Agent Systems</b> <i>(RAG, Evals, LangGraph, Guardrails)</i></summary>
 
 | System | Engineering Proof & Verified Benchmarks | Stack | Live / Code |
 | :--- | :--- | :--- | :--- |
@@ -33,7 +57,7 @@
 </details>
 
 <details>
-<summary><b>📊 Track 2 — Hiring for Data / Analytics / Quant Engineering?</b> <i>(Lakehouse, SQL, Experimentation)</i></summary>
+<summary><b>🟢 Track 2 — Data / Analytics / Quant Engineering</b> <i>(Lakehouse, SQL, Experimentation)</i></summary>
 
 | System | Engineering Proof & Verified Benchmarks | Stack | Live / Code |
 | :--- | :--- | :--- | :--- |
@@ -45,7 +69,7 @@
 </details>
 
 <details>
-<summary><b>⚙️ Track 3 — Hiring for Backend / Platform / DevTools Engineering?</b> <i>(AST Analysis, Security, Distributed Systems)</i></summary>
+<summary><b>🔵 Track 3 — Backend / Platform / DevTools Engineering</b> <i>(AST Analysis, Security, Distributed Systems)</i></summary>
 
 | System | Engineering Proof & Verified Benchmarks | Stack | Live / Code |
 | :--- | :--- | :--- | :--- |
@@ -121,22 +145,22 @@
 
 ---
 
-### Tech Stack & GitHub Telemetry
+### Tech Stack & Live GitHub Telemetry
 
 <p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white" alt="SQL" />
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
-  <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" />
-  <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langchain&logoColor=white" alt="LangGraph" />
-  <img src="https://img.shields.io/badge/DuckDB-FFF000?style=flat-square&logo=duckdb&logoColor=black" alt="DuckDB" />
-  <img src="https://img.shields.io/badge/PostgreSQL_pgvector-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-  <img src="https://img.shields.io/badge/ClickHouse-FFCC01?style=flat-square&logo=clickhouse&logoColor=black" alt="ClickHouse" />
-  <img src="https://img.shields.io/badge/PySpark-E25A1C?style=flat-square&logo=apachespark&logoColor=white" alt="PySpark" />
-  <img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white" alt="AWS" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
-  <img src="https://img.shields.io/badge/Terraform-844FBA?style=flat-square&logo=terraform&logoColor=white" alt="Terraform" />
+  <img src="https://img.shields.io/badge/Python-06B6D4?style=flat-square&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/TypeScript-8B5CF6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/SQL-10B981?style=flat-square&logo=postgresql&logoColor=white" alt="SQL" />
+  <img src="https://img.shields.io/badge/FastAPI-14B8A6?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
+  <img src="https://img.shields.io/badge/Next.js-1E293B?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" />
+  <img src="https://img.shields.io/badge/LangGraph-EC4899?style=flat-square&logo=langchain&logoColor=white" alt="LangGraph" />
+  <img src="https://img.shields.io/badge/DuckDB-F59E0B?style=flat-square&logo=duckdb&logoColor=black" alt="DuckDB" />
+  <img src="https://img.shields.io/badge/PostgreSQL_pgvector-3B82F6?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/ClickHouse-EAB308?style=flat-square&logo=clickhouse&logoColor=black" alt="ClickHouse" />
+  <img src="https://img.shields.io/badge/PySpark-F97316?style=flat-square&logo=apachespark&logoColor=white" alt="PySpark" />
+  <img src="https://img.shields.io/badge/AWS-6366F1?style=flat-square&logo=amazonwebservices&logoColor=white" alt="AWS" />
+  <img src="https://img.shields.io/badge/Docker-0EA5E9?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
+  <img src="https://img.shields.io/badge/Terraform-A855F7?style=flat-square&logo=terraform&logoColor=white" alt="Terraform" />
 </p>
 
 <img width="100%" src="./assets/activity.svg" alt="GitHub contributions and language breakdown" />
