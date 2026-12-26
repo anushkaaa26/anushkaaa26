@@ -33,7 +33,7 @@
       <b>🚀 What I Offer Your Engineering Team (Day-1 Impact)</b><br /><br />
       • <b>Production AI & Safety:</b> Evaluation-driven RAG, <code>sqlglot</code> AST guardrails, PII redaction, and sub-millisecond policy proxies.<br /><br />
       • <b>Data & Cloud Pipelines:</b> Serverless AWS Medallion lakehouses (PySpark, Athena, Terraform), DuckDB, and <code>pgvector</code> hybrid search.<br /><br />
-      • <b>Upstream OSS Rigor:</b> Active contributor to <b>SQLFluff</b> (merged), <b>SciPy</b>, <b>Hugging Face Hub</b>, <b>Langfuse</b>, and <b>Dagster</b>.<br /><br />
+      • <b>Upstream OSS Rigor:</b> Active contributor to <b>SQLFluff</b> (merged), <b>Hugging Face Hub</b>, <b>Langfuse</b>, and <b>Dagster</b>.<br /><br />
       • <b>Availability:</b> Open to <b>2026–2027 Internships & New-Grad Offers</b> (Remote / Gurugram / Noida / Bengaluru).
     </td>
   </tr>
@@ -89,7 +89,6 @@
 </a>
 
 - **[`sqlfluff/sqlfluff#9545`](https://github.com/sqlfluff/sqlfluff/pull/9545)** *(Merged)* — Fixed `Rule_Example_L001` documented SQL in `sqlfluff-plugin-example`; cleared Python 3.10–3.14, Rust dialect suites, `mypy`, and 100% coverage CI.
-- **[`scipy/scipy#27416`](https://github.com/scipy/scipy/pull/27416)** *(Open)* — Eliminated `FunctionDoc` docstring parsing in `xp_capabilities` via direct section-aware note insertion and `np_only` fast-path (`1.9x` faster decorator).
 - **[`huggingface/huggingface_hub#5677`](https://github.com/huggingface/huggingface_hub/pull/5677)** *(Open)* — Handled `sys.stderr is None` in console-less apps across `tqdm`, root logger, `StatusLine`, and `_LiveDisplay` (`ruff` + `pytest`).
 - **[`langfuse/langfuse#22604`](https://github.com/langfuse/langfuse/pull/22604)** *(Open · AI Gate Passed)* — Hardened CSV exports and table copy against formula injection (`CWE-1236`) across 11 TypeScript, ClickHouse SQL, and Next.js files.
 - **[`dagster-io/dagster#34651`](https://github.com/dagster-io/dagster/pull/34651)** *(Open)* — Normalized `..` segments and symlinks in dbt manifest artifact keys across `dagster-dg-cli` and `dagster-cloud-cli` (`33/33` pytest).
