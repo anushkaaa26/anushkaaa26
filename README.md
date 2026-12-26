@@ -1,12 +1,78 @@
-### Anushka Dhiman
-
-Software & AI engineer building backend systems, developer tools, and applied ML products in Python and TypeScript. Final-year B.Tech CSE (AI & ML) at VIT Bhopal.
-
-[LinkedIn](https://www.linkedin.com/in/anushka-dhiman-7b306027b/) · [Email](mailto:anushkadhiman101@gmail.com) · [Resume](https://github.com/anushkaaa26/anushka-resume)
+<div align="center">
+  <img width="100%" src="./assets/hero-banner.svg" alt="Anushka Dhiman - Software, AI & Data Engineer" />
+  <br /><br />
+  <a href="https://github.com/anushkaaa26/anushka-resume/blob/main/resume.pdf">
+    <img src="https://img.shields.io/badge/Resume-Download_1--Page_PDF-2563EB?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="Download Resume PDF" />
+  </a>
+  <a href="https://www.linkedin.com/in/anushka-dhiman-7b306027b/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="https://leetcode.com/u/anushkadhiman101/">
+    <img src="https://img.shields.io/badge/LeetCode-200%2B_Solved-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" />
+  </a>
+  <a href="mailto:anushkadhiman101@gmail.com">
+    <img src="https://img.shields.io/badge/Email-anushkadhiman101%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+</div>
 
 ---
 
-### Selected Work
+### Recruiter Quick-Explore (Click Your Hiring Track)
+
+<details open>
+<summary><b>🤖 Track 1 — Hiring for AI / LLM / Agent Systems?</b> <i>(RAG, Evals, LangGraph, Guardrails)</i></summary>
+
+| System | Engineering Proof & Verified Benchmarks | Stack | Live / Code |
+| :--- | :--- | :--- | :--- |
+| **PeopleOps Copilot** | Hybrid BM25 + FAISS RAG (`100%` accuracy / `0` hallucinations on 50 evals), Name & Gender Bias Audit (`100%` rank stability), `sqlglot` AST gate (`18/18 Pytest`) | `Python` `LangGraph` `FastAPI` `DuckDB` `Next.js` | [Live](https://peopleops-copilot.vercel.app/) · [Code](https://github.com/anushkaaa26/peopleops-copilot) |
+| **TrueHire** | ATS ingestion (`38` companies, `7,278` postings), `pgvector` HNSW + GIN hybrid RRF, grounded ghost-job critic (`1.00` tool/schema/groundedness on 50 evals, `30.4 ms` p50) | `Python` `FastAPI` `pgvector` `Docker` | [Live](https://true-hire-lime.vercel.app/) · [Code](https://github.com/anushkaaa26/TrueHire) |
+| **SentinelSQL** | Fail-closed `sqlglot` AST Text-to-SQL firewall (`0/15` red-team bypasses); lifted Qwen2.5-7B valid SQL `74% -> 88%` across 65-case financial benchmark | `Python` `sqlglot` `DuckDB` `TypeScript` | [Live](https://sentinel-sql.vercel.app/) · [Code](https://github.com/anushkaaa26/sentinel-sql) |
+| **Clearfit** | Hybrid ATS scorer (`50%` embeddings + `30%` hard skills + `20%` rubric) + browser voice/text mock interviewer with Supabase auth | `Next.js` `TypeScript` `OpenAI` `Postgres` | [Live](https://clearfit-resume-analyzer.vercel.app/) · [Code](https://github.com/anushkaaa26/clearfit-resume-analyzer) |
+| **FINORA** | Multi-agent financial intelligence with live NSE market data, Monte Carlo risk simulation, and SEC/filing RAG | `Python` `FastAPI` `Next.js` `RAG` | [Live](https://finora-frontend-kappa.vercel.app/) · [Code](https://github.com/anushkaaa26/FINORA-Multi-Agent-Financial-Decision-Intelligence-Platform) |
+
+</details>
+
+<details>
+<summary><b>📊 Track 2 — Hiring for Data / Analytics / Quant Engineering?</b> <i>(Lakehouse, SQL, Experimentation)</i></summary>
+
+| System | Engineering Proof & Verified Benchmarks | Stack | Live / Code |
+| :--- | :--- | :--- | :--- |
+| **PayPulse Lakehouse** | Terraform-provisioned AWS Medallion ETL (`339,515` records, `0` duplicates, `1,580` quarantined); SCD Type 2 Parquet cut Athena scan by **94.4%** (`3.9x` faster) | `AWS Glue` `PySpark` `Athena` `Terraform` | [Live](https://paypulse-lakehouse.vercel.app/) · [Code](https://github.com/anushkaaa26/paypulse-lakehouse) |
+| **NorthStar Growth** | End-to-end OTT/SaaS funnel, cohort retention, and Python statistical A/B test workbench with interactive KPI dashboard | `SQL` `Python` `Next.js` `Analytics` | [Live](https://northstar-growth-analytics.vercel.app/) · [Code](https://github.com/anushkaaa26/growth-analytics) |
+| **CausalPulse** | Geo-experimentation & synthetic control counterfactual lift estimator for non-randomized rollouts | `Python` `Causal Inference` `Dashboard` | [Live](https://causal-pulse-tfvb.vercel.app/dashboard) · [Code](https://github.com/anushkaaa26/causal-pulse) |
+| **Quant-Lab & Aegis-MM** | Nifty 50 strategy backtester with transaction friction & Deflated Sharpe + adverse-selection-aware market-making simulator | `Python` `NumPy` `Pandas` `Next.js` | [Quant-Lab](https://quant-lab-9943.vercel.app) · [Aegis-MM](https://github.com/anushkaaa26/aegis-mm-yubi) |
+
+</details>
+
+<details>
+<summary><b>⚙️ Track 3 — Hiring for Backend / Platform / DevTools Engineering?</b> <i>(AST Analysis, Security, Distributed Systems)</i></summary>
+
+| System | Engineering Proof & Verified Benchmarks | Stack | Live / Code |
+| :--- | :--- | :--- | :--- |
+| **ImpactLens** | Hybrid SHA-256 cached Python AST (`8.8 ms` re-index) + `coverage.py` graph in DuckDB + diff-scoped mutation testing; cut test selection to `11.8%` (**94.8% CI time saved**, `100%` mutant recall) | `Python` `AST` `DuckDB` `FastAPI` `Next.js` | [Live](https://impactlens-lyart-ten.vercel.app/) · [Code](https://github.com/anushkaaa26/impactlens) |
+| **AP2-Guard** | Zero-LLM deterministic AST-diff payment firewall validating `CartMandate` vs `IntentSpec` in **0.24 ms p99** (`100%` prompt-injection recall) for Stripe Issuing webhooks | `Python` `FastAPI` `RFC 8785` `Next.js` | [Live](https://ap2-guard.vercel.app/) · [Code](https://github.com/anushkaaa26/ap2-guard) |
+| **Ops-Pilot** | Incident triage & runbook automation co-pilot with structured diagnostics and audit trails | `Python` `TypeScript` `Next.js` | [Live](https://ops-pilot-sigma-seven.vercel.app/) · [Code](https://github.com/anushkaaa26/Ops-Pilot) |
+| **Acclime Eurotrack** | Engagement intelligence explorer with NL-to-SQL querying and Model Context Protocol (MCP) server | `Python` `MCP` `SQL` `FastAPI` | [Live](https://acclime-eurotrack.onrender.com) · [Code](https://github.com/anushkaaa26/acclime-eurotrack) |
+
+</details>
+
+---
+
+### Open Source Contributions
+
+<a href="https://github.com/anushkaaa26?tab=repositories">
+  <img width="100%" src="./assets/oss-contributions.svg" alt="Open Source Engineering Board" />
+</a>
+
+- **[`sqlfluff/sqlfluff#9545`](https://github.com/sqlfluff/sqlfluff/pull/9545)** *(Merged)* — Fixed `Rule_Example_L001` documented SQL in `sqlfluff-plugin-example`; cleared Python 3.10–3.14, Rust dialect suites, `mypy`, and 100% coverage CI.
+- **[`scipy/scipy#27416`](https://github.com/scipy/scipy/pull/27416)** *(Open)* — Eliminated `FunctionDoc` docstring parsing in `xp_capabilities` via direct section-aware note insertion and `np_only` fast-path (`1.9x` faster decorator).
+- **[`huggingface/huggingface_hub#5677`](https://github.com/huggingface/huggingface_hub/pull/5677)** *(Open)* — Handled `sys.stderr is None` in console-less apps across `tqdm`, root logger, `StatusLine`, and `_LiveDisplay` (`ruff` + `pytest`).
+- **[`langfuse/langfuse#22604`](https://github.com/langfuse/langfuse/pull/22604)** *(Open · AI Gate Passed)* — Hardened CSV exports and table copy against formula injection (`CWE-1236`) across 11 TypeScript, ClickHouse SQL, and Next.js files.
+- **[`dagster-io/dagster#34651`](https://github.com/dagster-io/dagster/pull/34651)** *(Open)* — Normalized `..` segments and symlinks in dbt manifest artifact keys across `dagster-dg-cli` and `dagster-cloud-cli` (`33/33` pytest).
+
+---
+
+### Flagship Systems
 
 <table>
   <tr>
@@ -55,30 +121,22 @@ Software & AI engineer building backend systems, developer tools, and applied ML
 
 ---
 
-### Activity
+### Tech Stack & GitHub Telemetry
+
+<p>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white" alt="SQL" />
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
+  <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" />
+  <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langchain&logoColor=white" alt="LangGraph" />
+  <img src="https://img.shields.io/badge/DuckDB-FFF000?style=flat-square&logo=duckdb&logoColor=black" alt="DuckDB" />
+  <img src="https://img.shields.io/badge/PostgreSQL_pgvector-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/ClickHouse-FFCC01?style=flat-square&logo=clickhouse&logoColor=black" alt="ClickHouse" />
+  <img src="https://img.shields.io/badge/PySpark-E25A1C?style=flat-square&logo=apachespark&logoColor=white" alt="PySpark" />
+  <img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white" alt="AWS" />
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
+  <img src="https://img.shields.io/badge/Terraform-844FBA?style=flat-square&logo=terraform&logoColor=white" alt="Terraform" />
+</p>
 
 <img width="100%" src="./assets/activity.svg" alt="GitHub contributions and language breakdown" />
-
----
-
-### More Projects
-
-| Repository | Summary | Links |
-| :--- | :--- | :--- |
-| **TrueHire** | Ghost-job risk scorer with hybrid BM25 + pgvector retrieval and evals | [Live](https://true-hire-lime.vercel.app) · [Code](https://github.com/anushkaaa26/TrueHire) |
-| **aegis-mm-yubi** | Adverse-selection-aware market-making simulator and risk engine | [Code](https://github.com/anushkaaa26/aegis-mm-yubi) |
-| **quant-lab** | Nifty 50 strategy backtester with transaction friction and Deflated Sharpe | [Live](https://quant-lab-9943.vercel.app) · [Code](https://github.com/anushkaaa26/quant-lab) |
-| **FINORA** | Multi-agent financial analyst with NSE data, Monte Carlo, and filing RAG | [Live](https://finora-frontend-kappa.vercel.app) · [Code](https://github.com/anushkaaa26/FINORA-Multi-Agent-Financial-Decision-Intelligence-Platform) |
-| **aether-os** | Enterprise ops workbench in Next.js, FastAPI, LangGraph, and PostgreSQL | [Live](https://aether-os-taupe.vercel.app) · [Code](https://github.com/anushkaaa26/aether-os) |
-| **paypulse-lakehouse** | Serverless AWS Medallion ETL pipeline on Glue PySpark, Athena, and Terraform | [Live](https://paypulse-lakehouse.vercel.app) · [Code](https://github.com/anushkaaa26/paypulse-lakehouse) |
-| **acclime-eurotrack** | Engagement intelligence explorer with NL-to-SQL and an MCP server | [Live](https://acclime-eurotrack.onrender.com) · [Code](https://github.com/anushkaaa26/acclime-eurotrack) |
-| **causal-pulse** | Geo-experimentation and synthetic control counterfactual lift estimator | [Code](https://github.com/anushkaaa26/causal-pulse) |
-
----
-
-### Stack
-
-- **Languages:** Python, TypeScript, SQL
-- **Backend & Data:** FastAPI, DuckDB, PostgreSQL, pgvector, Redis, PySpark
-- **Frontend:** Next.js, React, Tailwind CSS
-- **ML & Systems:** LangGraph, OpenCV, PyTorch, XGBoost, Docker, Terraform, GitHub Actions

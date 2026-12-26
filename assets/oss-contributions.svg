@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="266" viewBox="0 0 1080 266" role="img" aria-label="Open Source Contributions">
+  <rect x="0.75" y="0.75" width="1078.5" height="264.5" rx="10" fill="#0D1117" stroke="#30363D" stroke-width="1"/>
+
+  <text x="24" y="34" fill="#F0F6FC" font-size="15" font-weight="700"
+        font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif">OPEN SOURCE ENGINEERING BOARD</text>
+  <text x="1056" y="34" text-anchor="end" fill="#8B949E" font-size="12" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">1 Merged &#183; 4 Open Upstream PRs</text>
+  <line x1="24" y1="48" x2="1056" y2="48" stroke="#21262D" stroke-width="1"/>
+
+  <!-- Row 1: sqlfluff -->
+  <rect x="24" y="60" width="1032" height="34" rx="6" fill="#161B22" stroke="#30363D" stroke-width="0.8"/>
+  <rect x="34" y="67" width="70" height="20" rx="10" fill="#271B3D" stroke="#8957E5" stroke-width="0.8"/>
+  <text x="69" y="81" text-anchor="middle" fill="#D2A8FF" font-size="10.5" font-weight="700" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">MERGED</text>
+  <text x="118" y="81" fill="#F0F6FC" font-size="13" font-weight="600" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif">sqlfluff/sqlfluff #9545</text>
+  <text x="340" y="81" fill="#8B949E" font-size="12.5" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif">Fixed Rule_Example_L001 documented SQL; passed Python 3.10–3.14, Rust dialects, mypy &amp; 100% coverage</text>
+
+  <!-- Row 2: scipy -->
+  <rect x="24" y="100" width="1032" height="34" rx="6" fill="#161B22" stroke="#30363D" stroke-width="0.8"/>
+  <rect x="34" y="107" width="70" height="20" rx="10" fill="#0F291E" stroke="#238636" stroke-width="0.8"/>
+  <text x="69" y="121" text-anchor="middle" fill="#7EE787" font-size="10.5" font-weight="700" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">OPEN</text>
+  <text x="118" y="121" fill="#F0F6FC" font-size="13" font-weight="600" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif">scipy/scipy #27416</text>
+  <text x="340" y="121" fill="#8B949E" font-size="12.5" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif">Eliminated FunctionDoc parsing in xp_capabilities (1.9x faster) + canonical NumPyDoc ordering</text>
+
+  <!-- Row 3: huggingface_hub -->
+  <rect x="24" y="140" width="1032" height="34" rx="6" fill="#161B22" stroke="#30363D" stroke-width="0.8"/>
+  <rect x="34" y="147" width="70" height="20" rx="10" fill="#0F291E" stroke="#238636" stroke-width="0.8"/>
+  <text x="69" y="161" text-anchor="middle" fill="#7EE787" font-size="10.5" font-weight="700" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">OPEN</text>
+  <text x="118" y="161" fill="#F0F6FC" font-size="13" font-weight="600" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif">huggingface/huggingface_hub #5677</text>
+  <text x="340" y="161" fill="#8B949E" font-size="12.5" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif">Guarded sys.stderr is None in console-less apps across tqdm, logging, StatusLine &amp; upload display</text>
+
+  <!-- Row 4: langfuse -->
+  <rect x="24" y="180" width="1032" height="34" rx="6" fill="#161B22" stroke="#30363D" stroke-width="0.8"/>
+  <rect x="34" y="187" width="70" height="20" rx="10" fill="#0F291E" stroke="#238636" stroke-width="0.8"/>
+  <text x="69" y="201" text-anchor="middle" fill="#7EE787" font-size="10.5" font-weight="700" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">OPEN</text>
+  <text x="118" y="201" fill="#F0F6FC" font-size="13" font-weight="600" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif">langfuse/langfuse #22604</text>
+  <text x="340" y="201" fill="#8B949E" font-size="12.5" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif">Hardened CSV exports &amp; table copy vs CWE-1236 across 11 TypeScript / ClickHouse SQL / Next.js files</text>
+
+  <!-- Row 5: dagster -->
+  <rect x="24" y="220" width="1032" height="34" rx="6" fill="#161B22" stroke="#30363D" stroke-width="0.8"/>
+  <rect x="34" y="227" width="70" height="20" rx="10" fill="#0F291E" stroke="#238636" stroke-width="0.8"/>
+  <text x="69" y="241" text-anchor="middle" fill="#7EE787" font-size="10.5" font-weight="700" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">OPEN</text>
+  <text x="118" y="241" fill="#F0F6FC" font-size="13" font-weight="600" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif">dagster-io/dagster #34651</text>
+  <text x="340" y="241" fill="#8B949E" font-size="12.5" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif">Normalized .. segments &amp; symlinks in dbt manifest keys across dagster-dg-cli / dagster-cloud-cli</text>
+</svg>
