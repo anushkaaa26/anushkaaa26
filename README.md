@@ -98,6 +98,7 @@
 - **[`huggingface/huggingface_hub#5677`](https://github.com/huggingface/huggingface_hub/pull/5677)** *(Open)* — Handled `sys.stderr is None` in console-less apps across `tqdm`, root logger, `StatusLine`, and `_LiveDisplay` (`ruff` + `pytest`).
 - **[`langfuse/langfuse#22604`](https://github.com/langfuse/langfuse/pull/22604)** *(Open · AI Gate Passed)* — Hardened CSV exports and table copy against formula injection (`CWE-1236`) across 11 TypeScript, ClickHouse SQL, and Next.js files.
 - **[`dagster-io/dagster#34651`](https://github.com/dagster-io/dagster/pull/34651)** *(Open)* — Normalized `..` segments and symlinks in dbt manifest artifact keys across `dagster-dg-cli` and `dagster-cloud-cli` (`33/33` pytest).
+- **[`sympy/sympy#32006`](https://github.com/sympy/sympy/pull/32006)** *(Open)* — Propagated sign-uncertainty `NotImplementedError` in `mrv_leadterm` (`gruntz.py`) and `log._eval_nseries` (`262` pytest passed).
 
 ---
 
