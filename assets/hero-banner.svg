@@ -1,82 +1,55 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="226" viewBox="0 0 1080 226" role="img" aria-label="Anushka Dhiman - Software, AI and Data Engineer">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-labelledby="hero-title hero-desc" xmlns:c2pa="http://c2pa.org/manifest">
+  <title id="hero-title">Anushka Dhiman, Software, AI and Data Engineer</title>
+  <desc id="hero-desc">Name, focus areas, and four results measured on personal evals and benchmarks.</desc>
+  <style>
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace; }
+    .serif { font-family: Georgia, "Iowan Old Style", "Times New Roman", serif; }
+    .ring { transform-box: fill-box; transform-origin: center; animation: ping 2.4s ease-out infinite; }
+    .bar { transform-box: fill-box; transform-origin: left center; animation: grow 1.4s cubic-bezier(.2,.7,.2,1) both; }
+    .b1 { animation-delay: .25s; }
+    .b2 { animation-delay: .4s; }
+    .b3 { animation-delay: .55s; }
+    @keyframes grow { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+    @keyframes ping { 0% { opacity: .8; transform: scale(1); } 100% { opacity: 0; transform: scale(3); } }
+    @media (prefers-reduced-motion: reduce) { .ring, .bar { animation: none; } }
+  </style>
   <defs>
-    <linearGradient id="prismBg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#090B14"/>
-      <stop offset="50%" stop-color="#11162B"/>
-      <stop offset="100%" stop-color="#18122B"/>
-    </linearGradient>
-    <linearGradient id="topRainbow" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#22D3EE"/>
-      <stop offset="33%" stop-color="#A855F7"/>
-      <stop offset="66%" stop-color="#EC4899"/>
-      <stop offset="100%" stop-color="#F59E0B"/>
-    </linearGradient>
-    <linearGradient id="nameGrad" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#FFFFFF"/>
-      <stop offset="65%" stop-color="#E0F2FE"/>
-      <stop offset="100%" stop-color="#DDD6FE"/>
-    </linearGradient>
-    <radialGradient id="glowCyan" cx="0.15" cy="0.2" r="0.45">
-      <stop offset="0%" stop-color="#06B6D4" stop-opacity="0.22"/>
-      <stop offset="100%" stop-color="#06B6D4" stop-opacity="0"/>
-    </radialGradient>
-    <radialGradient id="glowPink" cx="0.88" cy="0.3" r="0.42">
-      <stop offset="0%" stop-color="#EC4899" stop-opacity="0.20"/>
-      <stop offset="100%" stop-color="#EC4899" stop-opacity="0"/>
-    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#FFFFFF" stroke-opacity="0.045"/>
+    </pattern>
   </defs>
 
-  <rect x="0.75" y="0.75" width="1078.5" height="224.5" rx="14" fill="url(#prismBg)" stroke="#2D3558" stroke-width="1.2"/>
-  <rect x="0.75" y="0.75" width="1078.5" height="224.5" rx="14" fill="url(#glowCyan)"/>
-  <rect x="0.75" y="0.75" width="1078.5" height="224.5" rx="14" fill="url(#glowPink)"/>
-  <rect x="1" y="1" width="1078" height="4.5" rx="2.5" fill="url(#topRainbow)"/>
+  <rect width="1200" height="340" rx="14" fill="#0D1B2A"/>
+  <rect width="1200" height="340" rx="14" fill="url(#grid)"/>
 
-  <!-- Decorative geometric accents -->
-  <circle cx="980" cy="48" r="24" fill="none" stroke="#22D3EE" stroke-opacity="0.22" stroke-width="1.2"/>
-  <circle cx="1018" cy="72" r="36" fill="none" stroke="#EC4899" stroke-opacity="0.18" stroke-width="1.2"/>
-  <circle cx="944" cy="86" r="10" fill="#A855F7" fill-opacity="0.25"/>
+  <!-- identity -->
+  <circle class="ring" cx="60" cy="56" r="6" fill="#5EEAD4"/>
+  <circle cx="60" cy="56" r="5" fill="#5EEAD4"/>
+  <text x="78" y="61" class="mono" font-size="15" fill="#9FB3C8">open to 2026–27 internships and new-grad roles</text>
+  <text x="56" y="150" class="serif" font-size="68" fill="#F1F5F9">Anushka Dhiman</text>
+  <text x="56" y="200" class="serif" font-style="italic" font-size="30" fill="#FFB547">Software, AI &amp; Data Engineer</text>
+  <text x="56" y="246" class="mono" font-size="16" fill="#9FB3C8">Evaluation-driven RAG, SQL guardrails, AWS lakehouses, upstream OSS</text>
 
-  <!-- Availability pill -->
-  <rect x="32" y="24" width="350" height="26" rx="13" fill="#062B24" stroke="#10B981" stroke-width="1"/>
-  <circle cx="48" cy="37" r="4.5" fill="#34D399">
-    <animate attributeName="opacity" values="1;0.3;1" dur="2s" repeatCount="indefinite"/>
-  </circle>
-  <text x="61" y="41" fill="#6EE7B7" font-size="11.5" font-weight="700"
-        font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif">OPEN TO INTERNSHIPS &amp; 2027 NEW-GRAD OFFERS</text>
+  <!-- readout -->
+  <rect x="800" y="34" width="344" height="272" rx="10" fill="#132336" stroke="#243B55"/>
+  <text x="824" y="70" class="mono" font-size="13" fill="#7C93AC">measured, not claimed</text>
 
-  <!-- Location / Degree pill -->
-  <rect x="394" y="24" width="278" height="26" rx="13" fill="#1E1B4B" stroke="#8B5CF6" stroke-width="1"/>
-  <text x="533" y="41" text-anchor="middle" fill="#DDD6FE" font-size="11.5" font-weight="600"
-        font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif">VIT Bhopal ('27) &#183; CGPA 8.11/10 &#183; India</text>
+  <text x="824" y="108" class="mono" font-size="13" fill="#C9D6E3">PeopleOps RAG, 50 evals</text>
+  <text x="1120" y="108" text-anchor="end" class="mono" font-size="15" fill="#FFB547">100%</text>
+  <rect x="824" y="118" width="296" height="8" rx="4" fill="#22364D"/>
+  <rect class="bar b1" x="824" y="118" width="296" height="8" rx="4" fill="#5EEAD4"/>
 
-  <!-- Name & Tagline -->
-  <text x="32" y="96" fill="url(#nameGrad)" font-size="34" font-weight="800" letter-spacing="-0.6"
-        font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif">Anushka Dhiman</text>
+  <text x="824" y="164" class="mono" font-size="13" fill="#C9D6E3">SentinelSQL red-team bypasses</text>
+  <text x="1120" y="164" text-anchor="end" class="mono" font-size="15" fill="#FFB547">0/15</text>
+  <rect x="824" y="174" width="296" height="8" rx="4" fill="#22364D"/>
 
-  <text x="32" y="127" fill="#E2E8F0" font-size="15.5" font-weight="600"
-        font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif">Software, AI &amp; Data Engineer &#183; Ex-AI/ML Intern @ Infosys Springboard</text>
+  <text x="824" y="220" class="mono" font-size="13" fill="#C9D6E3">PayPulse Athena scan cut</text>
+  <text x="1120" y="220" text-anchor="end" class="mono" font-size="15" fill="#FFB547">94.4%</text>
+  <rect x="824" y="230" width="296" height="8" rx="4" fill="#22364D"/>
+  <rect class="bar b2" x="824" y="230" width="279" height="8" rx="4" fill="#5EEAD4"/>
 
-  <text x="32" y="151" fill="#94A3B8" font-size="13" font-weight="400"
-        font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif">Shipping LLM guardrails, AST dev-tools, serverless lakehouses &amp; upstream open-source PRs</text>
-
-  <!-- Color-pop Telemetry Cards -->
-  <rect x="32" y="172" width="242" height="32" rx="8" fill="#0F172A" stroke="#22D3EE" stroke-opacity="0.65" stroke-width="1"/>
-  <rect x="32" y="172" width="5" height="32" rx="2.5" fill="#22D3EE"/>
-  <text x="46" y="192" fill="#22D3EE" font-size="12.5" font-weight="700" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">5 OSS PRs</text>
-  <text x="122" y="192" fill="#CBD5E1" font-size="11.5" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif">SQLFluff · SymPy · HF</text>
-
-  <rect x="288" y="172" width="248" height="32" rx="8" fill="#0F172A" stroke="#A855F7" stroke-opacity="0.65" stroke-width="1"/>
-  <rect x="288" y="172" width="5" height="32" rx="2.5" fill="#A855F7"/>
-  <text x="302" y="192" fill="#C084FC" font-size="12.5" font-weight="700" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">15+ Live Apps</text>
-  <text x="398" y="192" fill="#CBD5E1" font-size="11.5" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif">Deployed &amp; Eval'd</text>
-
-  <rect x="550" y="172" width="268" height="32" rx="8" fill="#0F172A" stroke="#EC4899" stroke-opacity="0.65" stroke-width="1"/>
-  <rect x="550" y="172" width="5" height="32" rx="2.5" fill="#EC4899"/>
-  <text x="564" y="192" fill="#F472B6" font-size="12.5" font-weight="700" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">0.24ms p99</text>
-  <text x="646" y="192" fill="#CBD5E1" font-size="11.5" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif">Firewall · 94.8% CI Cut</text>
-
-  <rect x="832" y="172" width="216" height="32" rx="8" fill="#0F172A" stroke="#F59E0B" stroke-opacity="0.65" stroke-width="1"/>
-  <rect x="832" y="172" width="5" height="32" rx="2.5" fill="#F59E0B"/>
-  <text x="846" y="192" fill="#FBBF24" font-size="12.5" font-weight="700" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">200+ LeetCode</text>
-  <text x="950" y="192" fill="#CBD5E1" font-size="11.5" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif">DSA &amp; ML</text>
-</svg>
+  <text x="824" y="276" class="mono" font-size="13" fill="#C9D6E3">Seismic model test accuracy</text>
+  <text x="1120" y="276" text-anchor="end" class="mono" font-size="15" fill="#FFB547">91%</text>
+  <rect x="824" y="286" width="296" height="8" rx="4" fill="#22364D"/>
+  <rect class="bar b3" x="824" y="286" width="269" height="8" rx="4" fill="#5EEAD4"/>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTo1N2JkNjA4OS01ZjAyLTQ2OWQtYmVjNy03NjA4NjVlODM1MGMAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaBkNdTbZ01ui4HtEWsn7IfcAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDoyZmViZWE2OC1iNzMzLTRiNzgtYjBiYy02Yjg0YzBiM2RkYjdscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNotPejGKctUYj5ZwbEmcXB3wAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggqKMVPC5oN6NAgPSKWPlIa2LniAlsvnY3UKx3crD3gOGkZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaEe3BUB3XXCYkjFuNhOUn/0AAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIIMr4XrN2fP0wOhVxmxRGAIN3FEvhMZsNk622M00MAG0ZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GQ5XZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjU3YmQ2MDg5LTVmMDItNDY5ZC1iZWM3LTc2MDg2NWU4MzUwYy9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOmViNjU2YTYxLWY3MWMtNGY0My05ODgyLTliOGE4YmQ5YzNiZnJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCCooxU8Lmg3o0CA9IpY+UhrYueICWy+djdQrHdysPeA4aJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggLMlLe8mNmpyou9FtcS0TR3cKSuKsM47EJ4WUhfyZXOuiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggMbs8OGsDdNzCRuU+c6SUju/eBiOdAwWicS9Tuv8I1Bx0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQLJy2FE3rpkqt7G0lbAVVn2djZK3Zm1jGTxpu2M0FRLVl3Be5H18xj4UVIhdhYgcs5maH7yfXugArVQDAU7c0Oc=</c2pa:manifest></metadata></svg>
