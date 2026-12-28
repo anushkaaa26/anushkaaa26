@@ -197,8 +197,8 @@ if not args.stats_only:
     h += tx(48, 358, 'and deterministic data pipelines.', 19, '#5e4349')
 
     # Cute rounded CTA pill
-    h += rect(48, 376, 256, 28, '#ffe4ef', 14, f'stroke="{SOFT_PINK}" stroke-width="1.2"')
-    h += tx(65, 394, 'Explore 13+ shipped systems ↗', 12, BERRY, 'mono')
+    h += rect(48, 376, 232, 28, '#ffe4ef', 14, f'stroke="{SOFT_PINK}" stroke-width="1.2"')
+    h += tx(65, 394, 'Visit my portfolio ↗', 12, BERRY, 'mono')
 
     # Right: Pastel "SYSTEMS ATELIER" Topology card
     h += rect(495, 42, 345, 336, '#ffffff', 16, f'stroke="{BORDER}" stroke-width="1.2" fill-opacity="0.92"')

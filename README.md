@@ -1,6 +1,6 @@
 <p align="center"><img src="gifs/ribbon-sparkles.gif" width="420" alt="Animated pastel pink bow and twinkling sparkles" /></p>
 
-<p align="center"><a href="https://github.com/anushkaaa26?tab=repositories"><img src="cards/hero.svg?v=pastel2" width="80%" alt="Anushka Dhiman — AI, Data and Systems Engineer. Evaluation-driven AI systems, AST firewalls, and deterministic data pipelines." /></a></p>
+<p align="center"><a href="https://anushkaaa26.github.io/"><img src="cards/hero.svg?v=pastel3" width="80%" alt="Open Anushka Dhiman’s portfolio. AI, Data and Systems Engineer building evaluation-driven AI systems, AST firewalls, and deterministic data pipelines." /></a></p>
 
 <p align="center"><a href="https://github.com/anushkaaa26?tab=repositories"><img src="cards/build.svg?v=pastel2" width="26.2%" alt="Systems: 13 shipped AI agents, AST firewalls, AWS lakehouses, and quant tools." /></a> <a href="https://github.com/sqlfluff/sqlfluff/pull/9545"><img src="cards/review.svg?v=pastel2" width="26.2%" alt="Open source: 7 upstream PRs across SQLFluff, Hugging Face, Langfuse, Dagster, and SymPy." /></a> <a href="https://github.com/anushkaaa26/impactlens"><img src="cards/frontend.svg?v=pastel2" width="26.2%" alt="Benchmarks: 94% CI time saved with ImpactLens Python AST and DuckDB test selection." /></a></p>
 
