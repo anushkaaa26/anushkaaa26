@@ -377,7 +377,7 @@ if not args.stats_only:
             LATTE,
             LATTE_BORDER,
             CARAMEL,
-            ['SHA-256 cached Python AST (8.8 ms) + coverage.py graph in DuckDB', 'with diff-scoped mutation testing and 100% mutant recall.'],
+            ['SHA-256 Python AST (8.8 ms) + DuckDB coverage graph', 'with diff-scoped mutation testing and 100% mutant recall.'],
             'PYTHON • AST • DUCKDB • NEXT.JS',
         ),
         (
