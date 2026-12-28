@@ -1,6 +1,6 @@
 <p align="center"><a href="https://github.com/anushkaaa26?tab=repositories"><img src="cards/hero.svg" width="75%" alt="Explore Anushka Dhiman’s repositories. AI and systems engineer building evaluation-driven AI systems and deterministic data and security pipelines." /></a></p>
 
-<p align="center"><img src="cards/heatmap.svg" width="75%" alt="Blue contribution calendar from my public GitHub profile." /></p>
+<p align="center"><img src="cards/heatmap.svg" width="75%" alt="Violet contribution calendar from my public GitHub profile." /></p>
 
 <p align="center"><img src="cards/activity.svg" width="75%" alt="Monthly GitHub contributions, current and best streak, active days, and busiest day." /></p>
 

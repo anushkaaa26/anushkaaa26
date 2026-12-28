@@ -15,7 +15,9 @@ from urllib.request import Request, urlopen
 ROOT = Path(__file__).resolve().parents[1]
 DIR = ROOT / 'cards'
 DATA = ROOT / 'data'
-BLUE = '#2f55ff'
+ACCENT = '#6d28d9'
+ROSE = '#e11d48'
+AMBER = '#f59e0b'
 PAPER = '#f3f3f1'
 INK = '#111111'
 GRAY = '#595962'
@@ -124,13 +126,13 @@ for _, n in reversed(streak_days):
     current += 1
 
 if not args.stats_only:
-    h = rect(0, 0, 880, 420, PAPER, 14) + rect(48, 49, 8, 8, BLUE, 2)
+    h = rect(0, 0, 880, 420, PAPER, 14) + rect(48, 49, 8, 8, ACCENT, 2)
     h += tx(66, 57, 'AI & SYSTEMS ENGINEER', 12, GRAY, 'mono', 'letter-spacing="1.35"')
     h += tx(44, 190, 'Anushka', 114, INK, 'serif', f'{anim("r", .15)} letter-spacing="-2.5"')
-    h += f'<g class="glow">{tx(44, 290, "Dhiman", 114, BLUE, "serif", f"{anim("r", .30)} font-style=\042italic\042 letter-spacing=\042-2.5\042")}</g>'
+    h += f'<g class="glow">{tx(44, 290, "Dhiman", 114, ACCENT, "serif", f"{anim("r", .30)} font-style=\042italic\042 letter-spacing=\042-2.5\042")}</g>'
     h += tx(48, 338, 'I build evaluation-driven AI systems', 19, '#37373b')
     h += tx(48, 365, 'and deterministic data & security pipelines.', 19, '#37373b')
-    h += tx(48, 396, 'Explore my repositories ↗', 16, BLUE, 'mono')
+    h += tx(48, 396, 'Explore my repositories ↗', 16, ACCENT, 'mono')
     # Abstract terminal rhythm: shape and indentation only, with no encoded letters.
     h += tx(477, 83, 'PIPELINES', 12, INK, 'mono', 'letter-spacing="2.2"')
     for x in range(478, 817, 8):
@@ -175,7 +177,7 @@ if not args.stats_only:
 g = rect(0, 0, 880, 245, PAPER, 14)
 g += tx(43, 60, f'{total:,} contributions', 36, INK, 'serif', anim('r', .8))
 g += tx(836, 60, f'PUBLIC GITHUB • {last.strftime("%d %b %Y").upper()}', 12, GRAY, 'mono', 'text-anchor="end" letter-spacing="1"')
-palette = ['#dedee0', '#c7d1ff', '#92a7ff', '#6280ff', BLUE]
+palette = ['#dedee0', '#ddd6fe', '#c4b5fd', '#8b5cf6', ACCENT]
 baseline = first - dt.timedelta(days=(first.weekday() + 1) % 7)
 for day, n in days:
     idx = (day - baseline).days
@@ -199,10 +201,10 @@ a += tx(40, 103, f'{total:,} contributions', 43, INK, 'serif', anim('r', 1.64))
 for j, count in enumerate(counts):
     x = 40 + 47.5 * j
     height = max(5, round(125 * count / max(1, max(counts))))
-    a += rect(x, 290 - height, 36, height, BLUE if j == bestmonth else INK if count else '#c4c4be', 4, anim('b', 1.88 + .055 * j))
+    a += rect(x, 290 - height, 36, height, ACCENT if j == bestmonth else INK if count else '#c4c4be', 4, anim('b', 1.88 + .055 * j))
     a += tx(x + 18, 313, calendar.month_abbr[j + 1], 11, GRAY, 'mono', 'text-anchor="middle"')
     if j == bestmonth:
-        a += tx(x + 18, 280 - height, str(count), 11, BLUE, 'mono', 'text-anchor="middle"')
+        a += tx(x + 18, 280 - height, str(count), 11, ACCENT, 'mono', 'text-anchor="middle"')
 a += '<path d="M616 67v243" stroke="#d6d6d2"/>'
 for k, (value, label) in enumerate([
     (f'{current}d / {best}d', 'current / best streak'),
@@ -225,7 +227,7 @@ if not args.stats_only:
     for k, (name, color, fg, category, big, unit, unit_x, lines) in enumerate([
         (
             'build',
-            BLUE,
+            ACCENT,
             '#ffffff',
             'SYSTEMS',
             '13',
@@ -235,7 +237,7 @@ if not args.stats_only:
         ),
         (
             'review',
-            '#ef3b2d',
+            ROSE,
             '#ffffff',
             'OPEN SOURCE',
             '07',
@@ -245,7 +247,7 @@ if not args.stats_only:
         ),
         (
             'frontend',
-            '#ffc81a',
+            AMBER,
             INK,
             'BENCHMARKS',
             '94',
@@ -304,11 +306,11 @@ if not args.stats_only:
             rect(0, 0, 284, 210, PAPER, 14)
             + tx(21, 38, tag, 11, GRAY, 'mono', 'letter-spacing="1"')
             + tx(21, 92, headline, 31 if len(headline) > 12 else 37, INK, 'serif')
-            + tx(261, 38, '↗', 15, BLUE, 'mono', 'text-anchor="end"')
+            + tx(261, 38, '↗', 15, ACCENT, 'mono', 'text-anchor="end"')
         )
         for i, l in enumerate(copy):
             b += tx(21, 125 + 18 * i, l, 12, '#38383d')
-        b += tx(21, 191, tags, 10, BLUE, 'mono')
+        b += tx(21, 191, tags, 10, ACCENT, 'mono')
         svg(name, 284, 210, f'<g {anim("r", 3.80 + k * .18)}>{b}</g>', headline, ' '.join(copy))
 
     tech_cards = [
@@ -331,8 +333,8 @@ if not args.stats_only:
     svg('tech-stack', 868, 210, composite, 'Tech stack', 'AI & agents, Data & cloud, Web & systems')
 
     for i, (key, title, desc, bg) in enumerate([
-        ('contact-email', 'Email', 'anushkadhiman101@gmail.com', BLUE),
-        ('contact-linkedin', 'LinkedIn', 'Anushka Dhiman', '#ef3b2d'),
+        ('contact-email', 'Email', 'anushkadhiman101@gmail.com', ACCENT),
+        ('contact-linkedin', 'LinkedIn', 'Anushka Dhiman', ROSE),
     ]):
         b = (
             rect(0, 0, 430, 117, bg, 13)
@@ -345,7 +347,7 @@ if not args.stats_only:
 
     entries = json.loads((DATA / 'contributions-showcase.json').read_text(encoding='utf-8'))
     for idx, (key, title, kind, detail, _) in enumerate(entries):
-        bg, fg = [(BLUE, '#ffffff'), ('#ef3b2d', '#ffffff'), ('#ffc81a', INK)][idx % 3]
+        bg, fg = [(ACCENT, '#ffffff'), (ROSE, '#ffffff'), (AMBER, INK)][idx % 3]
         b = rect(0, 0, 284, 210, bg, 14)
         b += tx(22, 38, kind, 11, fg, 'mono', 'letter-spacing="1"') + tx(261, 38, '↗', 16, fg, 'mono', 'text-anchor="end"')
         b += tx(22, 104, title, 34 if len(title) > 14 else 39, fg, 'serif')
