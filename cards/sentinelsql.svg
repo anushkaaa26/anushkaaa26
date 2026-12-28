@@ -4,8 +4,8 @@
 .b{animation:grow .75s cubic-bezier(.15,.74,.27,1) both var(--d,0s);transform-box:fill-box;transform-origin:bottom}
 .t{animation:tile .79s cubic-bezier(.16,.94,.28,1.14) both var(--d,0s);transform-box:fill-box;transform-origin:bottom}
 .glow{animation:shine 4.2s 1.2s infinite}
-.pulse{animation:pulseDot 2.4s ease-in-out infinite}
-.flow{stroke-dasharray:6 6;animation:dashFlow 1.8s linear infinite}
+.twinkle{animation:twinkle 3s ease-in-out infinite var(--d,0s);transform-box:fill-box;transform-origin:center}
+.flow{stroke-dasharray:5 5;animation:dashFlow 2s linear infinite}
 .count-frame{opacity:0;animation:countFrame .065s steps(1,end) var(--d)}
 .count-final{animation:appear .08s both var(--d)}
 @keyframes countFrame{from{opacity:1}to{opacity:0}}
@@ -13,8 +13,8 @@
 @keyframes appear{from{opacity:0}to{opacity:1}}
 @keyframes grow{from{transform:scaleY(.04)}to{transform:scaleY(1)}}
 @keyframes tile{from{opacity:0;transform:translateY(23px) rotate(-2deg)}to{opacity:1;transform:none}}
-@keyframes shine{0%,40%,100%{opacity:1}65%{opacity:.68}}
-@keyframes pulseDot{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.45;transform:scale(.82)}}
-@keyframes dashFlow{to{stroke-dashoffset:-24}}
+@keyframes shine{0%,40%,100%{opacity:1}65%{opacity:.72}}
+@keyframes twinkle{0%,100%{opacity:.95;transform:scale(1)}50%{opacity:.35;transform:scale(.75)}}
+@keyframes dashFlow{to{stroke-dashoffset:-20}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transform:none!important;opacity:1!important}.count-frame{display:none!important}}
-</style><g class="r" style="--d:3.26s"><rect x="0.5" y="0.5" width="429" height="209" rx="16" fill="#0f111a" stroke="#272b3f" stroke-width="1"/><rect x="18" y="0.5" width="394" height="2.5" rx="2" fill="#f59e0b" /><text x="24" y="38" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#9499b3" letter-spacing="1.1">04 / SQL FIREWALL</text><rect x="292" y="20" width="116" height="24" rx="12" fill="#1b1f33" stroke="#f59e0b" stroke-width="1"/><text x="350" y="36" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" fill="#f59e0b" text-anchor="middle" letter-spacing="0.8">0/15 BYPASSES</text><text x="24" y="92" font-family="Instrument, Georgia, serif" font-size="38" fill="#f3f4f8" >SentinelSQL</text><text x="24" y="128" font-family="system-ui, -apple-system, sans-serif" font-size="13" fill="#c7cbe0" >Fail-closed sqlglot AST Text-to-SQL firewall; lifted Qwen2.5-7B</text><text x="24" y="148" font-family="system-ui, -apple-system, sans-serif" font-size="13" fill="#c7cbe0" >valid SQL from 74% to 88% across 65 financial cases.</text><text x="24" y="186" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" fill="#f59e0b" letter-spacing="0.6">PYTHON • SQLGLOT • DUCKDB • TYPESCRIPT</text><text x="406" y="186" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15" fill="#9499b3" text-anchor="end">↗</text></g></svg>
+</style><g class="r" style="--d:3.26s"><rect x="0.5" y="0.5" width="429" height="209" rx="18" fill="#fff7f9" stroke="#f2cbd8" stroke-width="1.2"/><rect x="22" y="0.5" width="386" height="3" rx="2" fill="#be4b78" /><text x="24" y="38" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#87666e" letter-spacing="1.1">04 / SQL FIREWALL</text><rect x="286" y="20" width="122" height="24" rx="12" fill="#ffffff" stroke="#be4b78" stroke-width="1"/><text x="347" y="36" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" fill="#be4b78" text-anchor="middle" letter-spacing="0.6">✦ 0/15 BYPASSES</text><text x="24" y="92" font-family="Instrument, Georgia, serif" font-size="38" fill="#3d252b" >SentinelSQL</text><text x="24" y="128" font-family="system-ui, -apple-system, sans-serif" font-size="13" fill="#5e4349" >Fail-closed sqlglot AST Text-to-SQL firewall; lifted Qwen2.5-7B</text><text x="24" y="148" font-family="system-ui, -apple-system, sans-serif" font-size="13" fill="#5e4349" >valid SQL from 74% to 88% across 65 financial cases.</text><text x="24" y="186" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" fill="#be4b78" letter-spacing="0.6">PYTHON • SQLGLOT • DUCKDB • TYPESCRIPT</text><text x="406" y="186" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15" fill="#87666e" text-anchor="end">↗</text></g></svg>

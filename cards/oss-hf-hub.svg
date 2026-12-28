@@ -4,8 +4,8 @@
 .b{animation:grow .75s cubic-bezier(.15,.74,.27,1) both var(--d,0s);transform-box:fill-box;transform-origin:bottom}
 .t{animation:tile .79s cubic-bezier(.16,.94,.28,1.14) both var(--d,0s);transform-box:fill-box;transform-origin:bottom}
 .glow{animation:shine 4.2s 1.2s infinite}
-.pulse{animation:pulseDot 2.4s ease-in-out infinite}
-.flow{stroke-dasharray:6 6;animation:dashFlow 1.8s linear infinite}
+.twinkle{animation:twinkle 3s ease-in-out infinite var(--d,0s);transform-box:fill-box;transform-origin:center}
+.flow{stroke-dasharray:5 5;animation:dashFlow 2s linear infinite}
 .count-frame{opacity:0;animation:countFrame .065s steps(1,end) var(--d)}
 .count-final{animation:appear .08s both var(--d)}
 @keyframes countFrame{from{opacity:1}to{opacity:0}}
@@ -13,8 +13,8 @@
 @keyframes appear{from{opacity:0}to{opacity:1}}
 @keyframes grow{from{transform:scaleY(.04)}to{transform:scaleY(1)}}
 @keyframes tile{from{opacity:0;transform:translateY(23px) rotate(-2deg)}to{opacity:1;transform:none}}
-@keyframes shine{0%,40%,100%{opacity:1}65%{opacity:.68}}
-@keyframes pulseDot{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.45;transform:scale(.82)}}
-@keyframes dashFlow{to{stroke-dashoffset:-24}}
+@keyframes shine{0%,40%,100%{opacity:1}65%{opacity:.72}}
+@keyframes twinkle{0%,100%{opacity:.95;transform:scale(1)}50%{opacity:.35;transform:scale(.75)}}
+@keyframes dashFlow{to{stroke-dashoffset:-20}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transform:none!important;opacity:1!important}.count-frame{display:none!important}}
-</style><g class="r" style="--d:3.26s"><rect x="0.5" y="0.5" width="283" height="209" rx="16" fill="#0f111a" stroke="#272b3f" stroke-width="1"/><rect x="18" y="0.5" width="248" height="2.5" rx="2" fill="#22d3ee" /><rect x="22" y="22" width="103.8" height="22" rx="11" fill="#1b1f33" stroke="#22d3ee" stroke-width="1"/><text x="31" y="37" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" fill="#22d3ee" letter-spacing="0.9">OPEN FIX PR</text><text x="261" y="38" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="16" fill="#9499b3" text-anchor="end">↗</text><text x="22" y="106" font-family="Instrument, Georgia, serif" font-size="32" fill="#f3f4f8" >Hugging Face Hub</text><text x="22" y="154" font-family="system-ui, -apple-system, sans-serif" font-size="13" fill="#c7cbe0" >Console-less sys.stderr guard</text></g></svg>
+</style><g class="r" style="--d:3.26s"><rect x="0.5" y="0.5" width="283" height="209" rx="18" fill="#f8eae0" stroke="#e8cbb8" stroke-width="1.2"/><rect x="22" y="22" width="115.5" height="22" rx="11" fill="#ffffff" stroke="#ec4899" stroke-width="1"/><text x="31" y="37" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" fill="#ec4899" letter-spacing="0.7">✦ OPEN FIX PR</text><text x="261" y="38" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="16" fill="#87666e" text-anchor="end">↗</text><text x="22" y="106" font-family="Instrument, Georgia, serif" font-size="32" fill="#3d252b" >Hugging Face Hub</text><text x="22" y="154" font-family="system-ui, -apple-system, sans-serif" font-size="13" fill="#5e4349" >Console-less sys.stderr guard</text></g></svg>

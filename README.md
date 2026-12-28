@@ -2,7 +2,7 @@
 
 <p align="center"><a href="https://github.com/anushkaaa26?tab=repositories"><img src="cards/build.svg" width="26.2%" alt="Systems: 13 shipped AI agents, AST firewalls, AWS lakehouses, and quant tools." /></a> <a href="https://github.com/sqlfluff/sqlfluff/pull/9545"><img src="cards/review.svg" width="26.2%" alt="Open source: 7 upstream PRs across SQLFluff, Hugging Face, Langfuse, Dagster, and SymPy." /></a> <a href="https://github.com/anushkaaa26/impactlens"><img src="cards/frontend.svg" width="26.2%" alt="Benchmarks: 94% CI time saved with ImpactLens Python AST and DuckDB test selection." /></a></p>
 
-<p align="center"><img src="cards/heatmap.svg" width="80%" alt="Cyan and violet contribution calendar from my public GitHub profile." /></p>
+<p align="center"><img src="cards/heatmap.svg" width="80%" alt="Pastel pink contribution calendar from my public GitHub profile." /></p>
 
 <p align="center"><img src="cards/activity.svg" width="80%" alt="Monthly GitHub contributions, current and best streak, active days, and busiest day." /></p>
 
