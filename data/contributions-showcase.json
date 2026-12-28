@@ -1,0 +1,11 @@
+[
+  ["sqlfluff", "SQLFluff", "MERGED PR", "Fixed Rule_Example_L001 SQL", "https://github.com/sqlfluff/sqlfluff/pull/9545"],
+  ["hf-hub", "Hugging Face Hub", "OPEN FIX PR", "Console-less sys.stderr guard", "https://github.com/huggingface/huggingface_hub/pull/5677"],
+  ["langfuse", "Langfuse", "OPEN PR", "CSV formula injection fix", "https://github.com/langfuse/langfuse/pull/22604"],
+  ["dagster", "Dagster", "OPEN FIX PR", "dbt manifest key normalization", "https://github.com/dagster-io/dagster/pull/34651"],
+  ["sympy", "SymPy", "OPEN FIX PR", "Sign-uncertainty in gruntz", "https://github.com/sympy/sympy/pull/32006"],
+  ["langchain", "LangChain", "CLOSED FIX PR", "UTF-8 safe token text splitter", "https://github.com/langchain-ai/langchain/pull/42661"],
+  ["scipy", "SciPy", "CLOSED PERF PR", "Fast xp_capabilities note", "https://github.com/scipy/scipy/pull/27416"],
+  ["familyvault", "FamilyVault", "MERGED PRs", "60 FPS living tree canvas & a11y", "https://github.com/realruneett01/FamilyVault/pull/36"],
+  ["impactsense", "AI-ImpactSense", "MERGED PR", "91% RF seismic classifier app", "https://github.com/springboardmentor67/AI-ImpactSense/pull/13"]
+]
